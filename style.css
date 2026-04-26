@@ -1,0 +1,39 @@
+#box {
+  width: 300px;
+  height: 200px;
+  background: #4f46e5; /* added background so text is visible */
+  border-radius: 15px;
+  color: white;
+  padding: 20px;
+  margin: 50px auto;
+
+  display: flex;              /* IMPORTANT FIX */
+  flex-direction: column;     /* stack content */
+  align-items: center;        /* horizontal center */
+  justify-content: center;    /* vertical center */
+
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#box:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #06b6d4;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+h1{
+    display: flex;
+    justify-content: center;
+}
